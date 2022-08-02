@@ -1,7 +1,3 @@
-## Yocto Project and OpenEmbedded development training
-
-_Lab 1: First Yocto Project build_
-
 <u>Objectives:</u>
 * Set up an OpenEmbedded environment
 * Configure the project and choose a target
