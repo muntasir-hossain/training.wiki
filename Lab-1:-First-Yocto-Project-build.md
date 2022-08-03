@@ -1,4 +1,4 @@
-<u>Objectives:</u>
+<u>Objectives</u>
 * Set up an OpenEmbedded environment
 * Configure the project and choose a target
 * Build your first Poky image
@@ -40,6 +40,6 @@
 
 <u>Boot</u>
 ```
-# Press and hold S2 push button and then release it once the USB cable is plugged in
+# Press and hold S2 push button and then release it once the USB cable is plugged in. Finally login as root -
 ➜ root
 ```
