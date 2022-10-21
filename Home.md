@@ -7,5 +7,5 @@ The command logs for -
     * [Lab 5: Extend a recipe](https://github.com/muntasir-hossain/training/wiki/Lab-5:-Extend-a-recipe)
     * [Lab 6: Create a custom machine configuration](https://github.com/muntasir-hossain/training/wiki/Lab-6:-Create-a-custom-machine-configuration)
     * [Lab 7: Create a custom image](https://github.com/muntasir-hossain/training/wiki/Lab-7:-Create-a-custom-image)
-    * Lab 8: Develop your application in the Poky SDK
+    * [Lab 8: Develop your application in the Poky SDK](https://github.com/muntasir-hossain/training/wiki/Lab-8:-Develop-your-application-in-the-Poky-SDK)
      
