@@ -36,6 +36,7 @@ IMAGE_ROOTFS_EXTRA_SPACE_append = "${@bb.utils.contains("DISTRO_FEATURES", "syst
 <u>Add a custom package group</u>
 ```
 # Create custom package group for game related recipes and add ninvaders to this group
+# Add this group to the previously created image replacing direct inclusion of ninvaders
 SUMMARY = "Games"
 PR = "r0"
 
